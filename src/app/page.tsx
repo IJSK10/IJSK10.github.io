@@ -1,26 +1,53 @@
-import Image from "next/image";
 import Navbar from "@/components/navbar";
-import Sidebar from "@/components/sidebar";
+import Hero from "@/components/hero";
 import About from "@/components/about";
+import Education from "@/components/education"; // Moved up
 import Experience from "@/components/experience";
 import Projects from "@/components/projects";
-import Education from "@/components/education";
+import Publications from "@/components/publications";
+import Skills from "@/components/skills";
 import Contact from "@/components/contact";
 
 export default function Home() {
   return (
-    <div className="flex flex-col h-screen">
+    // Force the whole page to have the Navy background
+    <main className="min-h-screen bg-navy-900 text-slate-300 selection:bg-neon selection:text-navy-900">
       <Navbar />
-      <div className="flex flex-1">
-        <Sidebar />
-        <div className="flex flex-1 flex-col p-6 dark:bg-gray-800 dark:text-white">
+      
+      <Hero />
+      
+      {/* Main Container */}
+      <div className="container mx-auto px-6 md:px-12 lg:px-24 flex flex-col gap-32 pb-24">
+        
+        <section id="about" className="scroll-mt-24">
           <About />
+        </section>
+
+        <section id="education" className="scroll-mt-24">
+          <Education />
+        </section>
+
+        <section id="experience" className="scroll-mt-24">
           <Experience />
-          <Projects/>
-          <Education/>
-          <Contact/>
-        </div>
+        </section>
+
+        <section id="projects" className="scroll-mt-24">
+          <Projects />
+        </section>
+
+        <section id="publications" className="scroll-mt-24">
+           <Publications />
+        </section>
+
+        <section id="skills" className="scroll-mt-24">
+          <Skills />
+        </section>
+
+        <section id="contact" className="scroll-mt-24">
+          <Contact />
+        </section>
+        
       </div>
-    </div>
+    </main>
   );
 }

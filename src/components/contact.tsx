@@ -1,25 +1,52 @@
-import React from 'react'
+"use client";
 
-const Contact = () => {
+import { useState } from "react";
+
+export default function Contact() {
+  
   return (
-    <section id="contact" className="max-w-4xl mx-auto w-full mb-96">
-      <div className="container">
-        <h2 className="text-3xl font-bold mb-6 text-gray-900 dark:text-white">Contact</h2>
-        <p className="text-lg text-gray-700 dark:text-gray-300">
-          Feel free to reach out to me via the following contact methods:
-        </p>
-        <p className="text-lg text-gray-700 dark:text-gray-300 mt-4">
-          <strong>Email:</strong> 
-          <a href="mailto:saravana.41.5@gmail.com" className="text-blue-500 dark:text-blue-300 hover:underline">
-          {" "}saravana.41.5@gmail.com
-          </a>
-        </p>
-        <p className="text-lg text-gray-700 dark:text-gray-300 mt-2">
-          <strong>Phone:</strong> +1 934 255 9036
-        </p>
-      </div>
-    </section>
-  )
-}
+    <div className="max-w-2xl mx-auto text-center">
+      <h2 className="text-3xl font-bold text-slate-100 mb-8">Get In Touch</h2>
+      <p className="text-slate-300 mb-8">
+        Have a question or want to work together? Leave a message!
+      </p>
 
-export default Contact
+      <form 
+        action="https://formspree.io/f/meeegkqd" 
+        method="POST"
+        className="flex flex-col gap-4 text-left"
+      >
+        <label className="text-slate-100">Name</label>
+        <input 
+          type="text" 
+          name="name" 
+          required 
+          className="p-3 rounded bg-navy-800 border border-navy-700 text-slate-100 focus:outline-none focus:border-neon"
+        />
+        
+        <label className="text-slate-100">Email</label>
+        <input 
+          type="email" 
+          name="email" 
+          required 
+          className="p-3 rounded bg-navy-800 border border-navy-700 text-slate-100 focus:outline-none focus:border-neon"
+        />
+        
+        <label className="text-slate-100">Message</label>
+        <textarea 
+          name="message" 
+          rows={5} 
+          required 
+          className="p-3 rounded bg-navy-800 border border-navy-700 text-slate-100 focus:outline-none focus:border-neon"
+        />
+        
+        <button 
+          type="submit" 
+          className="mt-4 py-3 px-6 bg-transparent border border-neon text-neon hover:bg-neon/10 rounded transition-colors"
+        >
+          Send Message
+        </button>
+      </form>
+    </div>
+  );
+}
