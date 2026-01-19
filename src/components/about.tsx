@@ -104,7 +104,7 @@ const About = () => {
               <motion.li variants={itemVariants} className="flex gap-4 items-start">
                 <FaGraduationCap className="text-neon text-2xl mt-1 shrink-0" />
                  <div>
-                   Hello! I am <span className="text-neon font-semibold">Saravana Kumar</span>, currently pursuing my Master's in Computer Science at <span className="text-slate-100">Stony Brook University</span>.
+                   Hello! I am <span className="text-neon font-semibold">Saravana Kumar</span>, currently pursuing my Master&apos;s in Computer Science at <span className="text-slate-100">Stony Brook University</span>.
                  </div>
               </motion.li>
 
@@ -125,7 +125,7 @@ const About = () => {
               <motion.li variants={itemVariants} className="flex gap-4 items-start">
                  <FaGamepad className="text-neon text-2xl mt-1 shrink-0" />
                  <div>
-                   When I'm not coding, you can usually find me learning new things, exploring new game worlds, or tinkering with the latest DevOps tools.
+                   When I&apos;m not coding, you can usually find me learning new things, exploring new game worlds, or tinkering with the latest DevOps tools.
                  </div>
               </motion.li>
             </ul>
